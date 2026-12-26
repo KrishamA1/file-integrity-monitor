@@ -2,7 +2,7 @@
 
 **Takes a "fingerprint" of every file in a folder, then tells you the moment any file is added, changed or deleted. It also catches attackers who try to hide their changes by editing the fingerprint list itself.**
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white) ![No dependencies](https://img.shields.io/badge/dependencies-none-2e7d32) ![Tests](https://img.shields.io/badge/tests-23-2e7d32) ![SHA-256](https://img.shields.io/badge/hash-SHA--256-0e5e54) ![HMAC](https://img.shields.io/badge/tamper--proof-HMAC--SHA256-7b1fa2)
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white) ![No dependencies](https://img.shields.io/badge/dependencies-none-2e7d32) [![tests](https://github.com/KrishamA1/file-integrity-monitor/actions/workflows/tests.yml/badge.svg)](https://github.com/KrishamA1/file-integrity-monitor/actions/workflows/tests.yml) ![SHA-256](https://img.shields.io/badge/hash-SHA--256-0e5e54) ![HMAC](https://img.shields.io/badge/tamper--proof-HMAC--SHA256-7b1fa2)
 
 ---
 
